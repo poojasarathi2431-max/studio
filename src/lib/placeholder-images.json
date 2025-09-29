@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "main-dress",
+      "description": "Elegant pink chiffon dress on a mannequin.",
+      "imageUrl": "https://images.unsplash.com/photo-1697623998214-1bb9d518cfaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaW5rJTIwZHJlc3N8ZW58MHx8fHwxNzU5MTIwMTk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pink dress"
+    },
+    {
+      "id": "related-1",
+      "description": "A cream-colored evening dress.",
+      "imageUrl": "https://images.unsplash.com/photo-1560463023-df5d96fa4e1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjcmVhbSUyMGRyZXNzfGVufDB8fHx8MTc1OTEyMDE5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cream dress"
+    },
+    {
+      "id": "related-2",
+      "description": "A golden silk gown.",
+      "imageUrl": "https://images.unsplash.com/photo-1612880456252-48ed0046005e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnb2xkJTIwZ293bnxlbnwwfHx8fDE3NTkxMjAxOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold gown"
+    },
+    {
+      "id": "related-3",
+      "description": "A light blue formal dress.",
+      "imageUrl": "https://images.unsplash.com/photo-1641808895932-f3df5516ce14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibHVlJTIwZHJlc3N8ZW58MHx8fHwxNzU5MTIwMTk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue dress"
+    },
+    {
+      "id": "related-4",
+      "description": "A flowing pastel evening gown.",
+      "imageUrl": "https://images.unsplash.com/photo-1568378241395-262e2debcaab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZXZlbmluZyUyMGdvd258ZW58MHx8fHwxNzU5MDUzMDg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "evening gown"
+    }
+  ]
 }
